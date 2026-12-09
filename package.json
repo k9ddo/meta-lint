@@ -1,0 +1,32 @@
+{
+  "name": "meta-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and library to audit OpenGraph, Twitter/X, Discord, and Threads meta tags.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "bin": {
+    "meta-lint": "./bin/meta-lint.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "opengraph",
+    "seo",
+    "meta-tags",
+    "twitter-cards",
+    "discord-embed",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
