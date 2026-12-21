@@ -1,5 +1,5 @@
 {
-  "name": "meta-lint",
+  "name": "@k9ddo/meta-lint",
   "version": "1.0.0",
   "description": "Zero-dependency CLI and library to audit OpenGraph, Twitter/X, Discord, and Threads meta tags.",
   "type": "module",

@@ -16,10 +16,10 @@ Zero-dependency Node.js CLI and library for validating OpenGraph, Twitter/X, Dis
 ## CLI Usage
 
 ```bash
-npx meta-lint https://example.com
-npx meta-lint ./dist/index.html --json
-npx meta-lint https://example.com --markdown --strict
-npx meta-lint https://example.com --timeout 5000
+npx @k9ddo/meta-lint https://example.com
+npx @k9ddo/meta-lint ./dist/index.html --json
+npx @k9ddo/meta-lint https://example.com --markdown --strict
+npx @k9ddo/meta-lint https://example.com --timeout 5000
 ```
 
 ### Exit Codes
@@ -31,7 +31,7 @@ npx meta-lint https://example.com --timeout 5000
 ## Programmatic API
 
 ```js
-import { auditHtml, extractJsonLd, extractMeta } from 'meta-lint';
+import { auditHtml, extractJsonLd, extractMeta } from '@k9ddo/meta-lint';
 
 const report = auditHtml('<head><title>Demo</title></head>');
 console.log(report.score, report.errors, report.warnings, report.jsonLd);
