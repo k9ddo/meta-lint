@@ -37,6 +37,11 @@ const report = auditHtml('<head><title>Demo</title></head>');
 console.log(report.score, report.errors, report.warnings, report.jsonLd);
 ```
 
+## Maintenance & Contributions
+
+Pull requests, bug reports, and test coverage improvements are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+CI runs `node --test` on Node.js 20 and 22 for every push and pull request.
+
 ## License
 
 MIT

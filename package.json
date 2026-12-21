@@ -14,6 +14,13 @@
   "bin": {
     "meta-lint": "./bin/meta-lint.js"
   },
+  "files": [
+    "bin",
+    "src",
+    "types",
+    "LICENSE",
+    "README.md"
+  ],
   "scripts": {
     "test": "node --test"
   },
@@ -25,7 +32,16 @@
     "discord-embed",
     "cli"
   ],
+  "author": "Bimbisaar <https://github.com/k9ddo>",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/k9ddo/meta-lint.git"
+  },
+  "homepage": "https://github.com/k9ddo/meta-lint#readme",
+  "bugs": {
+    "url": "https://github.com/k9ddo/meta-lint/issues"
+  },
   "engines": {
     "node": ">=20.0.0"
   }
